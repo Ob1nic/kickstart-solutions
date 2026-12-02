@@ -1,6 +1,6 @@
 # Google Kick Start Solutions
 
-> Enunciados oficiais e arquivos de teste preservados em [google/coding-competitions-archive](https://github.com/google/coding-competitions-archive).
+> Official problem statements and test files preserved at [google/coding-competitions-archive](https://github.com/google/coding-competitions-archive).
 
 ## How the repository is organized
 - Each problem is located in `YEAR/round_X/problem_Y/`.
