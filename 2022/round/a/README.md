@@ -1,4 +1,6 @@
 
+#### ! README gerado por IA, a partir das minhas explicações e resoluções.
+
 # Google Kick Start 2022 - Round A
 
 ## Challenge Nine
@@ -205,37 +207,7 @@ Imprimimos o resultado no formato exigido pelo problema.
 
 ---
 
-## 5. Código completo
-
-```python
-t = int(input())
-
-for caso in range(1, t + 1):
-    n = input()
-
-    soma = sum(int(d) for d in n)
-    digito = (9 - soma % 9) % 9
-
-    resultado = ""
-    inseriu = False
-
-    for d in n:
-        if not inseriu and int(d) > digito:
-            if resultado or digito != 0:
-                resultado += str(digito)
-                inseriu = True
-
-        resultado += d
-
-    if not inseriu:
-        resultado += str(digito)
-
-    print(f"Case #{caso}: {resultado}")
-```
-
----
-
-## 6. Exemplos de execução
+## 5. Exemplos de execução
 
 ### Entrada
 
@@ -258,7 +230,7 @@ Os resultados correspondem aos exemplos oficiais do problema.
 
 ---
 
-## 7. Análise de complexidade
+## 6. Análise de complexidade
 
 Considerando N com k dígitos:
 
@@ -269,7 +241,7 @@ A solução é adequada para o limite de até 123456 dígitos.
 
 ---
 
-## 8. O que aprendi
+## 7. O que aprendi
 
 Neste desafio, pratiquei:
 
